@@ -1,0 +1,232 @@
+@font-face {
+    font-family: santoshi;
+    src: url(./Satoshi-Bold.otf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+.swiper-container {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.swiper-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.swiper-slide {
+    flex-shrink: 0;
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0.4;
+}
+
+.swiper-slide figcaption {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.687);
+    padding: 25px 30px;
+    border-radius: 12px;
+    max-width: 50%;
+    text-align: center;
+}
+
+.swiper-slide figcaption h1 {
+    font-family: santoshi;
+    font-size: 2.8vw;
+    line-height: 1.2;
+    margin: 18px 0px 12px 0px;
+}
+
+.swiper-slide figcaption p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.4vw;
+    line-height: 1.8vw;
+    font-weight: 300;
+    margin-bottom: 1vw;
+}
+
+.swiper-slide figcaption button {
+    font-family: sans-serif;
+    background-color: #FF794F;
+    color: white;
+    width: 140px;
+    padding: 15px 0;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease-in;
+}
+
+.swiper-slide figcaption button:hover {
+    background-color: #845f54!important;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12vmin;
+    cursor: pointer;
+}
+
+.swiper-button-prev {
+    left: 25px;
+}
+
+.swiper-button-next {
+    right: 25px;
+}
+
+.swiper-slide.slide1 figcaption {
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.swiper-slide.slide2 figcaption {
+    left: 8%;
+    transform: translateY(-50%);
+    text-align: center;
+
+}
+
+
+.swiper-slide.slide3 figcaption {
+    right: 8%;
+    text-align: center;
+    transform: translateY(-50%);
+
+}
+
+
+.swiper-pagination {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+}
+
+.swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    background-color: rgba(172, 78, 61, 0.749);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+.swiper-pagination-bullet-active {
+    background-color: #FE3C05;
+    transform: scale(1.1);
+}
+
+
+
+@media (max-width:600px) {
+    .slide1 img {
+        content: url('./image5.jpg');
+    }
+
+    .slide2 img {
+        content: url('./image4.jpg');
+    }
+
+    .slide3 img {
+        content: url('./image6.jpg');
+    }
+    
+
+    .swiper-wrapper {
+        background-color: #4D1500;
+        color: #E8E6E3;
+    }
+
+    .swiper-slide figcaption {
+        position: static !important;
+        transform: none !important;
+        text-align: center !important;
+        max-width: 75%;
+        margin: 20px auto;
+        padding: 17px 12px;
+    }
+
+    .swiper-slide img {
+        width: 100%;
+        height: auto;
+        opacity: 1;
+    }
+
+    .swiper-slide figcaption h1 {
+        font-size: 6.7vw;
+    }
+
+    .swiper-slide figcaption p {
+        font-size: 16px;
+        line-height: 28px;
+        margin: 20px 0px;
+        font-weight: 400;
+    }
+
+    .swiper-slide figcaption button {
+        padding: 18px 28px;
+        font-size: 4.7vw;
+        width: 70%;
+        border-radius: 30px;
+        margin: 12px auto 0 auto;
+        background-color: #C63C00;
+    }
+
+    .swiper-button-prev i,
+    .swiper-button-next i {
+        color: #d6d6d6 !important;
+    }
+
+    .swiper-button-prev,
+    .swiper-button-next {
+        top: 55%;
+    }
+
+    .swiper-button-prev {
+        left: 0px;
+    }
+
+    .swiper-button-next {
+        right: 0px;
+    }
+    .swiper-container{
+        max-height:92vh ;
+    }
+    .swiper-pagination {
+    bottom: 30px;
+}
+}
